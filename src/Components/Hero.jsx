@@ -1,3 +1,5 @@
+import { Link } from "react-router";
+
 function Hero() {
   return (
     <section className="hero" id="home">
@@ -8,7 +10,8 @@ function Hero() {
           Handpicked furniture, warm textures and timeless decor for calm,
           beautiful spaces.
         </p>
-        <a href="#contact" className="btn">Book a Consultation</a>
+        <Link to="/contact" className="btn">Book a Consultation</Link>
+        <Link to="/products" className="btn">Shop the Collection</Link>
       </div>
     </section>
   );
